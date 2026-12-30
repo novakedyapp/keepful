@@ -1,0 +1,113 @@
+:root {
+  --canvas: #F2F4F4;
+  --card: #FFFFFF;
+  --hairline: #DDE3E2;
+  --text: #14201F;
+  --secondary: #52605F;
+  --accent: #0B7A75;
+  --glow: linear-gradient(90deg, #0B7A75, #0B7A75);
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #0C1211;
+    --card: #161F1E;
+    --hairline: #2A3635;
+    --text: #EEF5F4;
+    --secondary: #A9B8B6;
+    --accent: #4FD8CB;
+    --glow: linear-gradient(90deg, #4FD8CB, #4FD8CB);
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 40px 22px 64px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+header img {
+  width: 64px;
+  height: 64px;
+  border-radius: 15px;
+  box-shadow: 0 2px 14px rgb(10 50 48 / 0.25);
+}
+
+header .eyebrow {
+  margin: 0;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--glow);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+h1, h2 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h1 { font-size: 34px; margin: 2px 0 0; }
+h2 { font-size: 21px; margin: 0 0 8px; }
+
+p { margin: 0 0 12px; }
+p:last-child { margin-bottom: 0; }
+
+.lede {
+  font-size: 19px;
+  color: var(--secondary);
+  margin-bottom: 28px;
+}
+
+section {
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: 20px;
+  padding: 20px 22px;
+  margin-bottom: 14px;
+}
+
+ul { margin: 0 0 12px; padding-left: 22px; }
+ul:last-child { margin-bottom: 0; }
+li { margin-bottom: 6px; }
+
+a { color: var(--accent); font-weight: 600; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.path { font-weight: 600; }
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+  font-size: 15px;
+}
+
+footer {
+  margin-top: 28px;
+  color: var(--secondary);
+  font-size: 14px;
+}
